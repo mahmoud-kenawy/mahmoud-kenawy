@@ -17,7 +17,7 @@
 
 ## 👨‍💻 About Me
 
-> 🎓 **B.Sc. Computer Science** @ Luxor University *(Expected June 2026)***
+> 🎓 **B.Sc. Computer Science** @ Luxor University *(September 2022 - June 2026)***
 
 I'm a passionate **Data Engineer** focused on designing and building robust, scalable data pipelines from ingestion to insight. I thrive on turning raw, messy data into clean, analytics-ready datasets using modern cloud-native tools and best engineering practices.
 
@@ -71,11 +71,11 @@ I'm a passionate **Data Engineer** focused on designing and building robust, sca
 
 ## 💼 Training & Programs 
 
-### 🔷 Data Engineering Trainee — DataTalks.Club DE Zoomcamp *(Jan 2026 – Present)*
+### 🔷 Data Engineering Trainee — DataTalks.Club DE Zoomcamp *(Jan 2026 – April 2026)*
 - Engineered end-to-end **batch & stream data pipelines** containerized with **Docker**, provisioned on cloud via **Terraform**
 - Implemented **data quality checks** and applied production-grade orchestration patterns with **Apache Airflow**
 
-### 🔷 Data Engineering Trainee — Digital Egypt Pioneers Initiative (DEPI), Microsoft Track *(Nov 2025 – Present)*
+### 🔷 Data Engineering Trainee — Digital Egypt Pioneers Initiative (DEPI), Microsoft Track *(Nov 2025 – July 2026)*
 - Automated ingestion and transformation pipelines using **Azure Data Factory** and **Azure Synapse Analytics** with CI/CD
 - Collaborated on **data modeling** tasks within the Azure ecosystem
 
