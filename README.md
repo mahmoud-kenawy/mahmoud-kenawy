@@ -69,7 +69,7 @@ I'm a passionate **Data Engineer** focused on designing and building robust, sca
 
 ---
 
-## 💼 Work Experience
+## 💼 Training & Programs 
 
 ### 🔷 Data Engineering Trainee — DataTalks.Club DE Zoomcamp *(Jan 2026 – Present)*
 - Engineered end-to-end **batch & stream data pipelines** containerized with **Docker**, provisioned on cloud via **Terraform**
